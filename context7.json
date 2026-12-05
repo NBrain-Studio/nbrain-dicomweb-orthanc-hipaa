@@ -1,0 +1,9 @@
+{
+  "projectTitle": "nbrain-dicomweb-orthanc-hipaa: Cloud PACS DICOMweb (QIDO-RS/WADO-RS PS3.18 JSON) HIPAA De-Identifier, Longitudinal Date-Shifter & Bilingual RadLex/SNOMED-CT/ICD-10 Ontology",
+  "description": "nbrain-dicomweb-orthanc-hipaa: Cloud PACS DICOMweb (QIDO-RS/WADO-RS PS3.18 JSON) HIPAA De-Identifier, Longitudinal Date-Shifter & Bilingual RadLex/SNOMED-CT/ICD-10 Ontology by Eng. Nadeem Mohamed Badr El-Din (nadeembadr.com) at NBrain (nbra.in).",
+  "excludeFolders": [
+    ".git",
+    "__pycache__",
+    "tests"
+  ]
+}
